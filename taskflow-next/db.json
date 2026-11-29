@@ -1,0 +1,71 @@
+{
+  "projects": [
+    {
+      "id": "site-esiee",
+      "name": "Refonte site ESIEE-IT",
+      "description": "Nouvelle vitrine pour la rentrée."
+    },
+    {
+      "id": "app-bde",
+      "name": "Application mobile BDE",
+      "description": "Billetterie et agenda des soirées étudiantes."
+    },
+    {
+      "id": "q77JqVCiAis",
+      "name": "Nouvelle maison avec Lulu",
+      "description": "LE goal ultime"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "projectId": "site-esiee",
+      "title": "Maquettes validées",
+      "status": "done",
+      "priority": 1
+    },
+    {
+      "id": "t2",
+      "projectId": "site-esiee",
+      "title": "Page formations",
+      "status": "doing",
+      "priority": 1
+    },
+    {
+      "id": "t3",
+      "projectId": "site-esiee",
+      "title": "Formulaire de contact",
+      "status": "todo",
+      "priority": 2
+    },
+    {
+      "id": "t4",
+      "projectId": "app-bde",
+      "title": "Créer la maquette",
+      "status": "done",
+      "priority": 1
+    },
+    {
+      "id": "t5",
+      "projectId": "app-bde",
+      "title": "Publier sur les stores",
+      "status": "todo",
+      "priority": 2
+    },
+    {
+      "projectId": "q77JqVCiAis",
+      "title": "Faire les visites",
+      "status": "done",
+      "priority": 1,
+      "id": "YJwHc3uZ1EE"
+    },
+    {
+      "projectId": "q77JqVCiAis",
+      "title": "Trouver un canapé",
+      "status": "todo",
+      "priority": 2,
+      "id": "gE8s0jBXg1E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
